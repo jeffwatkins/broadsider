@@ -6,6 +6,11 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1F3B9D7A2FE569D200A33834 /* ArgumentParser in Frameworks */ = {isa = PBXBuildFile; productRef = 1F3B9D792FE569D200A33834 /* ArgumentParser */; };
+		1F3B9D902FE6EF1400A33834 /* Mustache in Frameworks */ = {isa = PBXBuildFile; productRef = 1F3B9D8F2FE6EF1400A33834 /* Mustache */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXCopyFilesBuildPhase section */
 		1F3B9D6C2FE569B800A33834 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
@@ -33,6 +38,8 @@
 		1F3B9D6B2FE569B800A33834 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				1F3B9D902FE6EF1400A33834 /* Mustache in Frameworks */,
+				1F3B9D7A2FE569D200A33834 /* ArgumentParser in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -71,6 +78,10 @@
 				1F3B9D702FE569B800A33834 /* Broadsider */,
 			);
 			name = Broadsider;
+			packageProductDependencies = (
+				1F3B9D792FE569D200A33834 /* ArgumentParser */,
+				1F3B9D8F2FE6EF1400A33834 /* Mustache */,
+			);
 			productName = Broadsider;
 			productReference = 1F3B9D6E2FE569B800A33834 /* Broadsider */;
 			productType = "com.apple.product-type.tool";
@@ -99,6 +110,10 @@
 			);
 			mainGroup = 1F3B9D652FE569B800A33834;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1F3B9D782FE569D200A33834 /* XCRemoteSwiftPackageReference "swift-argument-parser" */,
+				1F3B9D8E2FE6EF1400A33834 /* XCRemoteSwiftPackageReference "GRMustache" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1F3B9D6F2FE569B800A33834 /* Products */;
 			projectDirPath = "";
@@ -284,6 +299,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1F3B9D782FE569D200A33834 /* XCRemoteSwiftPackageReference "swift-argument-parser" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-argument-parser.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.8.2;
+			};
+		};
+		1F3B9D8E2FE6EF1400A33834 /* XCRemoteSwiftPackageReference "GRMustache" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRMustache.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1F3B9D792FE569D200A33834 /* ArgumentParser */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1F3B9D782FE569D200A33834 /* XCRemoteSwiftPackageReference "swift-argument-parser" */;
+			productName = ArgumentParser;
+		};
+		1F3B9D8F2FE6EF1400A33834 /* Mustache */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1F3B9D8E2FE6EF1400A33834 /* XCRemoteSwiftPackageReference "GRMustache" */;
+			productName = Mustache;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1F3B9D662FE569B800A33834 /* Project object */;
 	validationLevel = 1;
